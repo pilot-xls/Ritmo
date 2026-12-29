@@ -55,3 +55,4 @@ Abre http://localhost:8000. Não há dependências de compilação.
 Substitui os ficheiros no mesmo repositório, mantendo o mesmo endereço. Abre online, aguarda a actualização e fecha/reabre a aplicação. A chave de armazenamento do progresso mantém-se. Exporta uma cópia antes da actualização, por precaução.
 
 O treino é uma proposta para principiantes sem limitações declaradas; adapta a carga e interrompe o exercício se houver dor aguda, tonturas ou mal-estar.
+
