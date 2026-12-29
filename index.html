@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <!-- Define a apresentação no telemóvel e os metadados da aplicação instalável. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111a18">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Plano de força de 12 semanas, em casa e ao ar livre.">
+  <title>Ritmo — O teu plano de treino</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <!-- Cabeçalho e indicador de ligação. -->
+  <header class="top">
+    <div class="brand"><span class="logo" aria-hidden="true">R</span><div><strong>ritmo<span class="dot">.</span></strong><small>O teu plano de treino</small></div></div>
+    <span id="connection" class="connection">● Online</span>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <!-- Navegação persistente entre áreas da aplicação. -->
+  <nav class="tabs" aria-label="Navegação principal">
+    <button data-tab="inicio" aria-current="page"><span aria-hidden="true">⌂</span>Início</button>
+    <button data-tab="treino"><span aria-hidden="true">▤</span>Treino</button>
+    <button data-tab="progresso"><span aria-hidden="true">▥</span>Progresso</button>
+    <button data-tab="mais"><span aria-hidden="true">⚙</span>Mais</button>
+  </nav>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <!-- Temporizador acessível, independente do ecrã actual. -->
+  <aside class="timer" id="timer" hidden aria-label="Temporizador">
+    <div><small id="timerLabel">Descanso</small><strong id="timerTime">01:00</strong></div>
+    <button id="timerPause" class="secondary">Pausar</button><button id="timerClose" class="icon" aria-label="Fechar temporizador">×</button>
+  </aside>
+  <!-- Janela de consulta da técnica, com imagens ampliadas. -->
+  <dialog id="techniqueDialog" aria-labelledby="techniqueTitle">
+    <div class="dialog-header"><h2 id="techniqueTitle">Técnica</h2><form method="dialog"><button class="secondary" aria-label="Fechar imagens">Fechar ×</button></form></div>
+    <div id="techniqueContent"></div>
+  </dialog>
+</body>
+</html>
